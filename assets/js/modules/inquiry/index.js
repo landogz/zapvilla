@@ -52,23 +52,23 @@ window.ZapVilla = window.ZapVilla || {};
       "</select>" +
       fieldError("room_type") +
       "</div>" +
+      '<div class="hidden" id="stay-fields"><div class="grid gap-4">' +
       '<div class="grid gap-4 sm:grid-cols-2">' +
-      '<div><label class="label" for="check_in">Check-in<span id="check_in-required">' +
+      '<div><label class="label" for="check_in">Check-in' +
       requiredMark() +
-      '</span></label><input class="input" id="check_in" name="check_in" type="date" required aria-describedby="check_in-error">' +
+      '</label><input class="input" id="check_in" name="check_in" type="date" aria-describedby="check_in-error">' +
       fieldError("check_in") +
       "</div>" +
-      '<div><label class="label" for="check_out">Check-out<span id="check_out-required">' +
+      '<div><label class="label" for="check_out">Check-out' +
       requiredMark() +
-      '</span></label><input class="input" id="check_out" name="check_out" type="date" required aria-describedby="check_out-error">' +
+      '</label><input class="input" id="check_out" name="check_out" type="date" aria-describedby="check_out-error">' +
       fieldError("check_out") +
       "</div></div>" +
-      '<div><label class="label" for="guests">Guests<span id="guests-required">' +
+      '<div><label class="label" for="guests">Guests' +
       requiredMark() +
-      '</span></label><input class="input" id="guests" name="guests" type="number" min="1" max="20" value="2" required inputmode="numeric" aria-describedby="guests-error guests-help">' +
-      '<p class="mt-1.5 text-sm text-muted" id="guests-help">Needed for villa stays. Optional for restobar or furniture questions.</p>' +
+      '</label><input class="input" id="guests" name="guests" type="number" min="1" max="20" value="2" inputmode="numeric" aria-describedby="guests-error">' +
       fieldError("guests") +
-      "</div>" +
+      "</div></div></div>" +
       '<div><label class="label" for="message">Message</label><textarea class="input min-h-28" id="message" name="message" maxlength="1000" placeholder="Share arrival time, guest count, or questions about the villa, restobar, or furniture."></textarea></div>' +
       '<div class="hidden" aria-hidden="true"><label for="company">Company</label><input id="company" name="company" tabindex="-1" autocomplete="off"></div>' +
       '<p class="text-sm text-muted">This sends your inquiry to ' +
@@ -95,12 +95,13 @@ window.ZapVilla = window.ZapVilla || {};
 
   function syncStayRequirements(form) {
     const required = needsStayDetails(form.room_type.value);
+    const stayFields = document.getElementById("stay-fields");
+    if (stayFields) stayFields.classList.toggle("hidden", !required);
     ["check_in", "check_out", "guests"].forEach(function (name) {
       const field = form[name];
-      const mark = document.getElementById(name + "-required");
       if (!field) return;
       field.required = required;
-      if (mark) mark.classList.toggle("hidden", !required);
+      if (!required) setFieldError(form, name, "");
     });
   }
 

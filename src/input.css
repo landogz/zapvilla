@@ -95,12 +95,12 @@
     @apply overflow-hidden rounded-3xl border border-line bg-white shadow-sm;
   }
 
-  .contact-card {
-    @apply block min-h-20 overflow-hidden rounded-3xl border border-line bg-white p-5 shadow-sm transition duration-200 hover:border-palm hover:bg-gold-soft;
+  .contact-panel {
+    @apply rounded-3xl border border-line bg-white p-5 shadow-sm;
   }
 
-  .contact-action {
-    @apply mt-2 text-sm font-semibold text-palm;
+  .contact-actions {
+    @apply mt-4 flex flex-wrap gap-2;
   }
 
   .input {
