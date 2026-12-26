@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/app.css">
+  <link rel="stylesheet" href="../assets/css/app.css?v=20261226">
 </head>
 <body data-page="contact">
   <div id="site-header"></div>
@@ -18,39 +18,112 @@
     <section class="bg-palm-dark py-16 text-white">
       <div class="container-page">
         <p class="section-kicker text-white/80">Contact</p>
-        <h1 class="font-display text-4xl sm:text-5xl">We are glad to help you plan</h1>
+        <h1 class="max-w-3xl font-display text-4xl sm:text-5xl">We are glad to help you plan</h1>
+        <p class="mt-4 max-w-2xl text-base leading-7 text-white/80">Call, email, or message ZAP VILLA, ZAP SPOT RESTOBAR, or ZAP Furniture. You can also send an inquiry and the villa will reply.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a class="btn-primary" href="#inquiry">Send an inquiry</a>
+          <a class="btn-secondary" href="tel:+639055266814">Call the villa</a>
+        </div>
       </div>
     </section>
-    <section class="container-page grid gap-8 py-16 lg:grid-cols-2">
-      <div>
-        <h2 class="section-title">Reach the villa</h2>
-        <div class="mt-8 grid gap-4">
-          <div class="card p-5"><p class="text-sm text-muted">Address</p><p class="mt-1 text-palm-dark">Carael, Botolan, Philippines, 2202</p></div>
-          <a class="card p-5" href="tel:+639055266814"><p class="text-sm text-muted">Mobile</p><p class="mt-1 text-palm-dark">0905 526 6814</p></a>
-          <a class="card p-5" href="mailto:amor.rialubin@gmail.com"><p class="text-sm text-muted">Email</p><p class="mt-1 break-all text-palm-dark">amor.rialubin@gmail.com</p></a>
-          <a class="card p-5" href="https://www.facebook.com/profile.php?id=61597801122830" target="_blank" rel="noopener noreferrer"><p class="text-sm text-muted">Facebook</p><p class="mt-1 text-palm-dark">ZAP VILLA</p></a>
-          <a class="card p-5" href="https://www.facebook.com/messages/t/61597801122830" target="_blank" rel="noopener noreferrer"><p class="text-sm text-muted">Messenger</p><p class="mt-1 text-palm-dark">ZAP VILLA</p></a>
-        </div>
-        <h2 class="section-title mt-12">Reach the restobar</h2>
-        <div class="mt-8 grid gap-4">
-          <div class="card p-5"><p class="text-sm text-muted">Address</p><p class="mt-1 text-palm-dark">Barangay Carael, Alamac, Botolan, 2202 Zambales</p></div>
-          <a class="card p-5" href="tel:+639509062557"><p class="text-sm text-muted">Mobile</p><p class="mt-1 text-palm-dark">0950 906 2557</p></a>
-          <a class="card p-5" href="https://www.facebook.com/488479951004425" target="_blank" rel="noopener noreferrer"><p class="text-sm text-muted">Facebook</p><p class="mt-1 text-palm-dark">ZAP SPOT RESTOBAR</p></a>
-          <a class="card p-5" href="dining.html"><p class="text-sm text-muted">Dining page</p><p class="mt-1 text-palm-dark">Hours, map, and menu inquiry</p></a>
-        </div>
-        <h2 class="section-title mt-12">Reach the furniture shop</h2>
-        <div class="mt-8 grid gap-4">
-          <div class="card p-5"><p class="text-sm text-muted">Address</p><p class="mt-1 text-palm-dark">Botolan, Philippines</p></div>
-          <a class="card p-5" href="tel:+639509062557"><p class="text-sm text-muted">Mobile</p><p class="mt-1 text-palm-dark">0950 906 2557</p></a>
-          <a class="card p-5" href="mailto:amor.rialubin@gmail.com"><p class="text-sm text-muted">Email</p><p class="mt-1 break-all text-palm-dark">amor.rialubin@gmail.com</p></a>
-          <a class="card p-5" href="https://www.facebook.com/ZAPsynthetic" target="_blank" rel="noopener noreferrer"><p class="text-sm text-muted">Facebook</p><p class="mt-1 text-palm-dark">ZAP Furniture</p></a>
-          <a class="card p-5" href="https://www.facebook.com/messages/t/565319880472717" target="_blank" rel="noopener noreferrer"><p class="text-sm text-muted">Messenger</p><p class="mt-1 text-palm-dark">ZAP Furniture</p></a>
-          <a class="card p-5" href="https://www.z-furniture.com/" target="_blank" rel="noopener noreferrer"><p class="text-sm text-muted">Website</p><p class="mt-1 text-palm-dark">z-furniture.com</p></a>
-          <a class="card p-5" href="furniture.html"><p class="text-sm text-muted">Furniture page</p><p class="mt-1 text-palm-dark">Hours, map, and shop details</p></a>
-        </div>
+    <section class="container-page grid gap-10 py-16 lg:grid-cols-[0.92fr_1.08fr] lg:items-start">
+      <div class="order-2 grid gap-10 lg:order-1">
+        <section aria-labelledby="villa-contact-title">
+          <h2 class="font-display text-2xl text-palm-dark sm:text-3xl" id="villa-contact-title">Reach the villa</h2>
+          <div class="mt-6 grid gap-3">
+            <div class="card p-5">
+              <p class="text-sm text-muted">Address</p>
+              <p class="mt-1 text-palm-dark">Carael, Botolan, Philippines, 2202</p>
+            </div>
+            <a class="contact-card" href="tel:+639055266814">
+              <p class="text-sm text-muted">Call ZAP VILLA</p>
+              <p class="mt-1 text-lg font-semibold text-palm-dark">0905 526 6814</p>
+              <p class="contact-action">Tap to call</p>
+            </a>
+            <a class="contact-card" href="mailto:amor.rialubin@gmail.com">
+              <p class="text-sm text-muted">Email ZAP VILLA</p>
+              <p class="mt-1 break-all text-palm-dark">amor.rialubin@gmail.com</p>
+              <p class="contact-action">Tap to email</p>
+            </a>
+            <a class="contact-card" href="https://www.facebook.com/profile.php?id=61597801122830" target="_blank" rel="noopener noreferrer">
+              <p class="text-sm text-muted">Facebook</p>
+              <p class="mt-1 text-palm-dark">ZAP VILLA</p>
+              <p class="contact-action">Open Facebook</p>
+            </a>
+            <a class="contact-card" href="https://www.facebook.com/messages/t/61597801122830" target="_blank" rel="noopener noreferrer">
+              <p class="text-sm text-muted">Messenger</p>
+              <p class="mt-1 text-palm-dark">ZAP VILLA</p>
+              <p class="contact-action">Open Messenger</p>
+            </a>
+          </div>
+        </section>
+        <section aria-labelledby="restobar-contact-title">
+          <h2 class="font-display text-2xl text-palm-dark sm:text-3xl" id="restobar-contact-title">Reach the restobar</h2>
+          <div class="mt-6 grid gap-3">
+            <div class="card p-5">
+              <p class="text-sm text-muted">Address</p>
+              <p class="mt-1 text-palm-dark">Barangay Carael, Alamac, Botolan, 2202 Zambales</p>
+            </div>
+            <a class="contact-card" href="tel:+639509062557">
+              <p class="text-sm text-muted">Call ZAP SPOT RESTOBAR</p>
+              <p class="mt-1 text-lg font-semibold text-palm-dark">0950 906 2557</p>
+              <p class="contact-action">Tap to call</p>
+            </a>
+            <a class="contact-card" href="https://www.facebook.com/488479951004425" target="_blank" rel="noopener noreferrer">
+              <p class="text-sm text-muted">Facebook</p>
+              <p class="mt-1 text-palm-dark">ZAP SPOT RESTOBAR</p>
+              <p class="contact-action">Open Facebook</p>
+            </a>
+            <a class="contact-card" href="dining.html">
+              <p class="text-sm text-muted">Dining page</p>
+              <p class="mt-1 text-palm-dark">Hours, map, and menu inquiry</p>
+              <p class="contact-action">View dining details</p>
+            </a>
+          </div>
+        </section>
+        <section aria-labelledby="furniture-contact-title">
+          <h2 class="font-display text-2xl text-palm-dark sm:text-3xl" id="furniture-contact-title">Reach the furniture shop</h2>
+          <div class="mt-6 grid gap-3">
+            <div class="card p-5">
+              <p class="text-sm text-muted">Address</p>
+              <p class="mt-1 text-palm-dark">Botolan, Philippines</p>
+            </div>
+            <a class="contact-card" href="tel:+639509062557">
+              <p class="text-sm text-muted">Call ZAP Furniture</p>
+              <p class="mt-1 text-lg font-semibold text-palm-dark">0950 906 2557</p>
+              <p class="contact-action">Tap to call</p>
+            </a>
+            <a class="contact-card" href="mailto:amor.rialubin@gmail.com">
+              <p class="text-sm text-muted">Email ZAP Furniture</p>
+              <p class="mt-1 break-all text-palm-dark">amor.rialubin@gmail.com</p>
+              <p class="contact-action">Tap to email</p>
+            </a>
+            <a class="contact-card" href="https://www.facebook.com/ZAPsynthetic" target="_blank" rel="noopener noreferrer">
+              <p class="text-sm text-muted">Facebook</p>
+              <p class="mt-1 text-palm-dark">ZAP Furniture</p>
+              <p class="contact-action">Open Facebook</p>
+            </a>
+            <a class="contact-card" href="https://www.facebook.com/messages/t/565319880472717" target="_blank" rel="noopener noreferrer">
+              <p class="text-sm text-muted">Messenger</p>
+              <p class="mt-1 text-palm-dark">ZAP Furniture</p>
+              <p class="contact-action">Open Messenger</p>
+            </a>
+            <a class="contact-card" href="https://www.z-furniture.com/" target="_blank" rel="noopener noreferrer">
+              <p class="text-sm text-muted">Website</p>
+              <p class="mt-1 text-palm-dark">z-furniture.com</p>
+              <p class="contact-action">Open website</p>
+            </a>
+            <a class="contact-card" href="furniture.html">
+              <p class="text-sm text-muted">Furniture page</p>
+              <p class="mt-1 text-palm-dark">Hours, map, and shop details</p>
+              <p class="contact-action">View furniture details</p>
+            </a>
+          </div>
+        </section>
       </div>
-      <div class="card p-6 sm:p-8">
+      <div class="card order-1 self-start p-6 sm:p-8 lg:sticky lg:top-24 lg:order-2" id="inquiry">
         <h2 class="font-display text-3xl text-palm-dark">Send an inquiry</h2>
+        <p class="mt-3 text-sm leading-6 text-muted">Use this form for a villa stay, restobar visit, or furniture question. Required fields are marked with an asterisk.</p>
         <div class="mt-6" data-inquiry-form></div>
       </div>
     </section>
@@ -61,7 +134,7 @@
   <script src="../assets/js/shared/data.js"></script>
   <script src="../assets/js/shared/toast.js"></script>
   <script src="../assets/js/shared/layout.js"></script>
-  <script src="../assets/js/modules/inquiry/index.js"></script>
+  <script src="../assets/js/modules/inquiry/index.js?v=20261226"></script>
   <script src="../assets/js/boot.js"></script>
 </body>
 </html>

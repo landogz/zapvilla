@@ -25,6 +25,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -94,8 +95,20 @@
     @apply overflow-hidden rounded-3xl border border-line bg-white shadow-sm;
   }
 
+  .contact-card {
+    @apply block min-h-20 overflow-hidden rounded-3xl border border-line bg-white p-5 shadow-sm transition duration-200 hover:border-palm hover:bg-gold-soft;
+  }
+
+  .contact-action {
+    @apply mt-2 text-sm font-semibold text-palm;
+  }
+
   .input {
-    @apply min-h-11 w-full rounded-2xl border border-line bg-white px-4 py-2.5 text-sm text-ink outline-none transition focus:border-gold;
+    @apply min-h-11 w-full rounded-2xl border border-line bg-white px-4 py-2.5 text-sm text-ink transition focus:border-gold;
+  }
+
+  .field-error {
+    @apply mt-1.5 text-sm text-danger;
   }
 
   .label {
