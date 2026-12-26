@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Location | ZAP VILLA</title>
+  <meta name="description" content="Find ZAP VILLA in Carael, Botolan, Zambales, ZAP SPOT RESTOBAR at Alamac, Carael, and ZAP Furniture in Botolan, Philippines.">
+  <meta name="theme-color" content="#1f4a28">
+  <link rel="icon" href="../assets/images/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body data-page="location">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="bg-palm-dark py-16 text-white">
+      <div class="container-page">
+        <p class="section-kicker text-white/80">Location</p>
+        <h1 class="font-display text-4xl sm:text-5xl">Carael, Botolan, Zambales</h1>
+      </div>
+    </section>
+    <section class="container-page grid gap-10 py-16 lg:grid-cols-2">
+      <div>
+        <h2 class="section-title">How to find the villa</h2>
+        <p class="mt-5 leading-7 text-muted">Carael, Botolan, Philippines, 2202</p>
+        <p class="mt-4 leading-7 text-muted">Google Maps does not yet have a ZAP VILLA pin, so this map searches Carael, Botolan. Call 0905 526 6814 if you need help with directions. Check-in and check-out times are confirmed when you inquire.</p>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+          <div class="card p-5"><p class="text-sm text-muted">Check-in</p><p class="mt-1 font-display text-2xl text-palm-dark">Inquire</p></div>
+          <div class="card p-5"><p class="text-sm text-muted">Check-out</p><p class="mt-1 font-display text-2xl text-palm-dark">Inquire</p></div>
+        </div>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a class="btn-primary" id="villa-map-link" href="https://www.google.com/maps/search/?api=1&query=Carael+Botolan+Zambales" target="_blank" rel="noopener noreferrer">Open villa area in Maps</a>
+          <a class="btn-outline" href="tel:+639055266814">Call for directions</a>
+        </div>
+      </div>
+      <div class="card min-h-80 overflow-hidden">
+        <iframe class="h-80 w-full min-h-80 lg:h-full" id="villa-map" title="Map of Carael, Botolan, Zambales" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+    <section class="bg-sand/40 py-16">
+      <div class="container-page grid gap-10 lg:grid-cols-2">
+        <div>
+          <p class="section-kicker">Dining</p>
+          <h2 class="section-title">ZAP SPOT RESTOBAR</h2>
+          <p class="mt-5 leading-7 text-muted">Barangay Carael, Alamac, Botolan, 2202 Zambales</p>
+          <p class="mt-2 text-muted">Plus code 72CP+Q6 Botolan, Zambales</p>
+          <p class="mt-2 text-muted">Along National Highway, in front of KR Hardware</p>
+          <a class="btn-primary mt-8" id="restobar-map-link" href="https://www.google.com/maps/place/ZAP+SPOT+RESTOBAR/@15.2719338,120.0355809,1107m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3394253f773fb151:0xd7188f586cf876d0!8m2!3d15.2719338!4d120.0355809!16s%2Fg%2F11yn_q9yjp" target="_blank" rel="noopener noreferrer">Open restobar in Maps</a>
+        </div>
+        <div class="card min-h-80 overflow-hidden">
+          <iframe class="h-80 w-full min-h-80" id="restobar-map" title="Map of ZAP SPOT RESTOBAR in Carael, Botolan" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+    <section class="container-page grid gap-10 py-16 lg:grid-cols-2">
+      <div>
+        <p class="section-kicker">Furniture</p>
+        <h2 class="section-title">ZAP Furniture</h2>
+        <p class="mt-5 leading-7 text-muted">Botolan, Philippines</p>
+        <p class="mt-4 leading-7 text-muted">Facebook lists the furniture page in Botolan. Google Maps does not yet show a confirmed ZAP Furniture pin, so this map searches Botolan. Call 0950 906 2557 if you need help with directions.</p>
+        <a class="btn-primary mt-8" id="furniture-map-link" href="https://www.google.com/maps/search/?api=1&query=ZAP+Furniture+Botolan+Philippines" target="_blank" rel="noopener noreferrer">Open furniture area in Maps</a>
+      </div>
+      <div class="card min-h-80 overflow-hidden">
+        <iframe class="h-80 w-full min-h-80" id="furniture-map" title="Map search for ZAP Furniture in Botolan, Philippines" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/vendor/axios.min.js"></script>
+  <script src="../assets/js/shared/paths.js"></script>
+  <script src="../assets/js/shared/data.js"></script>
+  <script src="../assets/js/shared/toast.js"></script>
+  <script src="../assets/js/shared/layout.js"></script>
+  <script src="../assets/js/modules/map/index.js"></script>
+  <script src="../assets/js/boot.js"></script>
+</body>
+</html>

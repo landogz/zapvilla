@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dining | ZAP VILLA</title>
+  <meta name="description" content="ZAP SPOT RESTOBAR in Alamac, Carael, Botolan. Dine-in and takeout, Google rating 5.0 from 1 review. Inquire for the current menu.">
+  <meta name="theme-color" content="#1f4a28">
+  <link rel="icon" href="../assets/images/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body data-page="dining">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="relative isolate overflow-hidden bg-palm-dark">
+      <img class="absolute inset-0 h-full w-full object-cover opacity-50" src="../assets/images/restobar-bar.jpg" alt="Temporary stock photo of a restobar bar">
+      <div class="container-page relative py-20">
+        <p class="section-kicker text-white/80">Dining</p>
+        <h1 class="max-w-3xl font-display text-4xl text-white sm:text-5xl">ZAP SPOT RESTOBAR</h1>
+        <p class="placeholder-note text-white/70">Temporary stock photo. Real restobar photos will replace this slot.</p>
+      </div>
+    </section>
+    <section class="container-page grid items-center gap-10 py-16 lg:grid-cols-2">
+      <div>
+        <p class="section-kicker">In Carael</p>
+        <h2 class="section-title">Good food, great drinks, and unforgettable moments</h2>
+        <p class="mt-5 leading-7 text-muted">ZAP SPOT RESTOBAR is the restaurant connected to this villa site. Google lists dine-in and takeout at Barangay Carael, Alamac, Botolan. The Facebook tagline is good food, great drinks, and unforgettable moments.</p>
+        <p class="mt-4 leading-7 text-muted">No priced menu is published online, so please inquire for the current menu. Google currently shows a 5.0 rating from 1 review, with Food 5, Service 5, and Atmosphere 5.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a class="btn-primary" href="tel:+639509062557">Call 0950 906 2557</a>
+          <a class="btn-outline" href="book.html">Ask about dining with your stay</a>
+        </div>
+      </div>
+      <div>
+        <img class="h-80 w-full rounded-3xl object-cover" src="../assets/images/restobar-food.jpg" alt="Temporary stock photo of restobar dining">
+        <p class="placeholder-note">Temporary stock photo</p>
+      </div>
+    </section>
+    <section class="bg-sand/40 py-16">
+      <div class="container-page grid gap-6 lg:grid-cols-2">
+        <div class="card p-6 sm:p-8">
+          <h2 class="font-display text-3xl text-palm-dark">Hours</h2>
+          <ul class="mt-5 grid gap-2 text-sm leading-6 text-muted">
+            <li>Monday: 10:00 AM to 8:00 PM</li>
+            <li>Tuesday: 10:00 AM to 8:00 PM</li>
+            <li>Wednesday: Closed</li>
+            <li>Thursday: 10:00 AM to 8:00 PM</li>
+            <li>Friday: 10:00 AM to 2:00 AM</li>
+            <li>Saturday: 10:00 AM to 2:00 AM</li>
+            <li>Sunday: 10:00 AM to 8:00 PM</li>
+          </ul>
+        </div>
+        <div class="card p-6 sm:p-8">
+          <h2 class="font-display text-3xl text-palm-dark">Find the restobar</h2>
+          <p class="mt-4 leading-7 text-muted">Barangay Carael, Alamac, Botolan, 2202 Zambales</p>
+          <p class="mt-2 text-muted">Plus code 72CP+Q6 Botolan, Zambales</p>
+          <p class="mt-2 text-muted">Along National Highway, in front of KR Hardware</p>
+          <p class="mt-2 text-muted">Nearby: Tophier's Bougainvillea Flower Garden</p>
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+            <a class="btn-primary" id="restobar-map-link" href="https://www.google.com/maps/place/ZAP+SPOT+RESTOBAR/@15.2719338,120.0355809,1107m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3394253f773fb151:0xd7188f586cf876d0!8m2!3d15.2719338!4d120.0355809!16s%2Fg%2F11yn_q9yjp" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <a class="btn-outline" href="https://www.facebook.com/488479951004425" target="_blank" rel="noopener noreferrer">Restobar Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container-page py-16">
+      <div class="card min-h-80 overflow-hidden">
+        <iframe class="h-80 w-full" id="restobar-map" title="Map of ZAP SPOT RESTOBAR in Carael, Botolan" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/vendor/axios.min.js"></script>
+  <script src="../assets/js/shared/paths.js"></script>
+  <script src="../assets/js/shared/data.js"></script>
+  <script src="../assets/js/shared/toast.js"></script>
+  <script src="../assets/js/shared/layout.js"></script>
+  <script src="../assets/js/modules/map/index.js"></script>
+  <script src="../assets/js/boot.js"></script>
+</body>
+</html>

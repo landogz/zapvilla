@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Book | ZAP VILLA</title>
+  <meta name="description" content="Inquire about a stay at ZAP VILLA. Send the form to the villa email, call, or message Facebook. Inquire for current rates.">
+  <meta name="theme-color" content="#1f4a28">
+  <link rel="icon" href="../assets/images/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body data-page="book">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="bg-palm-dark py-16 text-white">
+      <div class="container-page">
+        <p class="section-kicker text-white/80">Reservations</p>
+        <h1 class="font-display text-4xl sm:text-5xl">Inquire about your stay</h1>
+        <p class="mt-4 max-w-2xl text-white/80">Send an inquiry to the villa email, call, or message Facebook. The villa will confirm availability and the current rate.</p>
+      </div>
+    </section>
+    <section class="container-page grid gap-8 py-16 lg:grid-cols-[1.1fr_0.9fr]">
+      <div class="card p-6 sm:p-8">
+        <h2 class="font-display text-3xl text-palm-dark">Inquiry form</h2>
+        <div class="mt-6" data-inquiry-form></div>
+      </div>
+      <aside class="grid gap-4 self-start">
+        <a class="card flex min-h-20 items-center p-5" href="tel:+639055266814">
+          <div><p class="text-sm text-muted">Call the villa</p><p class="font-display text-2xl text-palm-dark">0905 526 6814</p></div>
+        </a>
+        <a class="card flex min-h-20 items-center p-5" href="mailto:amor.rialubin@gmail.com">
+          <div><p class="text-sm text-muted">Email</p><p class="break-all font-display text-xl text-palm-dark">amor.rialubin@gmail.com</p></div>
+        </a>
+        <a class="card flex min-h-20 items-center p-5" href="https://www.facebook.com/profile.php?id=61597801122830" target="_blank" rel="noopener noreferrer">
+          <div><p class="text-sm text-muted">Message on Facebook</p><p class="font-display text-2xl text-palm-dark">ZAP VILLA</p></div>
+        </a>
+        <a class="card flex min-h-20 items-center p-5" href="https://www.facebook.com/messages/t/61597801122830" target="_blank" rel="noopener noreferrer">
+          <div><p class="text-sm text-muted">Messenger</p><p class="font-display text-2xl text-palm-dark">ZAP VILLA</p></div>
+        </a>
+        <a class="card flex min-h-20 items-center p-5" href="tel:+639509062557">
+          <div><p class="text-sm text-muted">Call the restobar</p><p class="font-display text-2xl text-palm-dark">0950 906 2557</p></div>
+        </a>
+        <a class="card flex min-h-20 items-center p-5" href="https://www.facebook.com/488479951004425" target="_blank" rel="noopener noreferrer">
+          <div><p class="text-sm text-muted">Restobar Facebook</p><p class="font-display text-2xl text-palm-dark">ZAP SPOT RESTOBAR</p></div>
+        </a>
+        <a class="card flex min-h-20 items-center p-5" href="tel:+639509062557">
+          <div><p class="text-sm text-muted">Call ZAP Furniture</p><p class="font-display text-2xl text-palm-dark">0950 906 2557</p></div>
+        </a>
+        <a class="card flex min-h-20 items-center p-5" href="https://www.facebook.com/messages/t/565319880472717" target="_blank" rel="noopener noreferrer">
+          <div><p class="text-sm text-muted">Furniture Messenger</p><p class="font-display text-2xl text-palm-dark">ZAP Furniture</p></div>
+        </a>
+      </aside>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/vendor/axios.min.js"></script>
+  <script src="../assets/js/shared/paths.js"></script>
+  <script src="../assets/js/shared/data.js"></script>
+  <script src="../assets/js/shared/toast.js"></script>
+  <script src="../assets/js/shared/layout.js"></script>
+  <script src="../assets/js/modules/inquiry/index.js"></script>
+  <script src="../assets/js/boot.js"></script>
+</body>
+</html>

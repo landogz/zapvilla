@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gallery | ZAP VILLA</title>
+  <meta name="description" content="Temporary stock gallery for ZAP VILLA, ZAP SPOT RESTOBAR, and ZAP Furniture. Real photos will replace these images later.">
+  <meta name="theme-color" content="#1f4a28">
+  <link rel="icon" href="../assets/images/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body data-page="gallery">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="bg-palm-dark py-16 text-white">
+      <div class="container-page">
+        <p class="section-kicker text-white/80">Gallery</p>
+        <h1 class="font-display text-4xl sm:text-5xl">Temporary stock photos for now</h1>
+        <p class="mt-4 max-w-2xl text-white/80">These free stock images are temporary. They are not real ZAP VILLA, ZAP SPOT RESTOBAR, or ZAP Furniture photos.</p>
+      </div>
+    </section>
+    <section class="container-page py-12">
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Gallery filters">
+        <button class="chip chip-active" type="button" data-gallery-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-gallery-filter="exterior" aria-pressed="false">Exterior</button>
+        <button class="chip" type="button" data-gallery-filter="stay" aria-pressed="false">Stay</button>
+        <button class="chip" type="button" data-gallery-filter="amenities" aria-pressed="false">Amenities</button>
+        <button class="chip" type="button" data-gallery-filter="dining" aria-pressed="false">Dining</button>
+        <button class="chip" type="button" data-gallery-filter="furniture" aria-pressed="false">Furniture</button>
+      </div>
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" id="gallery-grid"></div>
+    </section>
+  </main>
+  <div class="fixed inset-0 z-[70] hidden items-center justify-center bg-black/85 p-4" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="absolute right-4 top-4 inline-flex min-h-11 min-w-11 items-center justify-center rounded-full bg-white text-palm-dark" id="lightbox-close" type="button" aria-label="Close photo">
+      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="absolute left-3 top-1/2 inline-flex min-h-11 min-w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-palm-dark" id="lightbox-prev" type="button" aria-label="Previous photo">
+      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <figure class="max-w-5xl">
+      <img class="max-h-[75vh] w-full object-contain" id="lightbox-image" alt="">
+      <figcaption class="mt-3 text-center text-sm text-white" id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="absolute right-3 top-1/2 inline-flex min-h-11 min-w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-palm-dark" id="lightbox-next" type="button" aria-label="Next photo">
+      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div id="site-footer"></div>
+  <script src="../assets/js/vendor/axios.min.js"></script>
+  <script src="../assets/js/shared/paths.js"></script>
+  <script src="../assets/js/shared/data.js"></script>
+  <script src="../assets/js/shared/toast.js"></script>
+  <script src="../assets/js/shared/layout.js"></script>
+  <script src="../assets/js/modules/gallery/index.js"></script>
+  <script src="../assets/js/boot.js"></script>
+</body>
+</html>
